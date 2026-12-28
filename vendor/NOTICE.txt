@@ -1,0 +1,9 @@
+Inter (Latin, variable, @fontsource-variable/inter 5.2.5)
+https://github.com/rsms/inter
+SIL Open Font License 1.1, see inter-license.txt.
+
+MP3 encoding uses LAME via lamejs 1.2.1 by Alex Zhukov.
+https://lame.sourceforge.net/ and https://github.com/zhuker/lamejs
+Unmodified readable source is included in lame.all.js as a separate library.
+LGPL 3.0, see lame-license.txt. The library can be replaced with a compatible
+implementation. Debugging modifications to the library is permitted.
