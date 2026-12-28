@@ -1,38 +1,41 @@
-# BeatBop-1.4.0
+﻿# BeatBop
 
-BeatBop Development Log
+Record vocals, build beats and mix songs in your browser. Created by Vezzo910.
 
-v1.4.0 — Mobile and Distribution
+[Open BeatBop](https://xanxadu.github.io/BeatBop-1.4.0/)
+
+## Start a song
+
+1. On the Beat track, choose **Import** or **Make beat**.
+2. Connect headphones and choose **Record** on the Vocals track. Press **Stop recording** to keep the take.
+3. To add another part, choose **Add track**. Click the track name to rename it. The three dots open track options.
+4. Choose **Export** for a stereo WAV, MP3 or individual WAV stems.
+
+## Projects and backups
+
+BeatBop saves projects in the current browser. To move a project to another device or keep a backup, open **BeatBop → Projects & backups → Export project JSON**. The file includes your recordings and edits. Importing a backup creates a new project.
+
+**Save recovery point** keeps one snapshot per project in the same browser. Opening it creates a separate copy. Clearing site data removes local projects and recovery points.
+
+## Development log
+
+### 1.5.0 · Tracks and recording
+
+- Added track types, track reordering, a compact view and Fit song.
+- Added vocal comping, punch recording, volume automation, filter chains and track freezing.
+- Added recovery points and 24-bit WAV export.
+- Improved stereo waveform display and shortened the playback scheduling delay.
+
+### 1.4.0 · Mobile and distribution
+
 - Added an Android app preview with system file pickers.
 - Added mobile installation guidance and WAV sharing.
 - Improved mobile layouts and recording cleanup when the app is backgrounded.
 - Added Windows and Android distribution builds.
 
-v1.3.0 — Windows Desktop Preview
-- Packaged BeatBop as a Windows desktop app.
-- Added a native Save As dialog and full-screen shortcut.
-- Added a dedicated project storage location.
+## Running the web app
 
-v1.2.0 — Performance and Offline Support
-- Improved waveform rendering and meter updates.
-- Moved MP3 encoding into a background worker.
-- Added offline support and project JSON backups.
-- Improved reliability when saving and exporting projects.
+Serve this directory from localhost or HTTPS. Keep the js and vendor directories alongside index.html. No build step is required. After the first successful offline installation, close all open studio tabs and reopen the site to activate a pending update.
 
-v1.1.0 — Studio Interface
-- Organized studio controls and export options.
-- Added mobile workspace navigation.
-- Improved mixer and effects controls.
+See [third-party credits](vendor/NOTICE.txt) for Inter and the MP3 encoder.
 
-v1.0.1 — Initial Release
-- Released the browser-based BeatBop studio.
-- Added multitrack recording, editing, effects and exports.
-- Added local project saving.
-
-Pre-release
-- Built the first BeatBop versions.
-- Fixed mixer controls, knob rendering and WAV submission.
-- Added settings, microphone selection and track normalization.
-- Added recording count-in, FX bypass and project backups.
-- Added keyboard shortcuts, help, beat-making tools and fade controls.
-- Refined the amber theme, branding and mobile WAV import.
